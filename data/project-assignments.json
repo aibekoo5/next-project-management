@@ -1,0 +1,18 @@
+[
+    { "id": 1, "userId": 1, "projectId": 1, "role": "Project Manager" },
+    { "id": 2, "userId": 2, "projectId": 1, "role": "Developer" },
+    { "id": 3, "userId": 5, "projectId": 1, "role": "Data Analyst" },
+    { "id": 4, "userId": 1, "projectId": 2, "role": "Project Manager" },
+    { "id": 5, "userId": 9, "projectId": 2, "role": "Frontend Developer" },
+    { "id": 6, "userId": 8, "projectId": 3, "role": "DevOps Engineer" },
+    { "id": 7, "userId": 3, "projectId": 3, "role": "Designer" },
+    { "id": 8, "userId": 2, "projectId": 4, "role": "Developer" },
+    { "id": 9, "userId": 12, "projectId": 5, "role": "Product Owner" },
+    { "id": 10, "userId": 6, "projectId": 6, "role": "System Administrator" },
+    { "id": 11, "userId": 4, "projectId": 7, "role": "Tester" },
+    { "id": 12, "userId": 7, "projectId": 8, "role": "Junior Developer" },
+    { "id": 13, "userId": 10, "projectId": 9, "role": "Architect" },
+    { "id": 14, "userId": 11, "projectId": 10, "role": "HR Specialist" },
+    { "id": 15, "userId": 13, "projectId": 11, "role": "Database Administrator" }
+  ]
+  

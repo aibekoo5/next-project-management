@@ -1,0 +1,158 @@
+export const translations = {
+  en: {
+    // Auth
+    login: "Login",
+    logout: "Logout",
+    email: "Email",
+    password: "Password",
+    enterCredentials: "Enter your credentials to continue",
+    loginSuccess: "Login successful",
+    welcomeBack: "Welcome back, {name}!",
+    loginFailed: "Login failed",
+    invalidCredentials: "Invalid credentials. Please try again.",
+    demoHint: "Hint: Use any email from the users.json file",
+
+    // Dashboard
+    dashboard: "Dashboard",
+    welcomeMessage: "Welcome, {name}! Here are your projects.",
+    searchProjects: "Search projects...",
+    all: "All",
+    active: "Active",
+    ongoing: "Ongoing",
+    planned: "Planned",
+    completed: "Completed",
+    clickToViewDetails: "Click to view details",
+    noProjectsFound: "No projects found",
+
+    // Project Details
+    status: "Status",
+    addTask: "Add Task",
+    addNewTask: "Add New Task",
+    enterTaskDetails: "Enter the details for the new task",
+    taskTitle: "Task Title",
+    selectStatus: "Select Status",
+    projectNotFound: "Project not found",
+    noTasksInStatus: "No tasks in this status",
+    tasks: "Tasks",
+
+    // Team
+    teamMembers: "Team Members",
+    addMember: "Add Member",
+    addTeamMember: "Add Team Member",
+    addTeamMemberDesc: "Add a team member to this project",
+    user: "User",
+    selectUser: "Select user",
+    role: "Role",
+    enterRole: "Enter role (e.g. Developer)",
+    noTeamMembers: "No team members assigned to this project",
+    remove: "Remove",
+
+    // Stats
+    totalProjects: "Total Projects",
+    activeProjects: "Active Projects",
+    completedProjects: "Completed Projects",
+    taskCompletion: "Task Completion",
+
+    // Settings
+    settings: "Settings",
+    profile: "Profile",
+    yourProfileInfo: "Your profile information",
+    appearance: "Appearance",
+    manageAppearance: "Manage your theme and language preferences",
+    theme: "Theme",
+    light: "Light",
+    dark: "Dark",
+    system: "System",
+    language: "Language",
+
+    // Errors
+    pageNotFound: "Page Not Found",
+    pageNotFoundDesc: "The page you're looking for doesn't exist or has been moved.",
+    backToHome: "Back to Home",
+    somethingWentWrong: "Something Went Wrong",
+    errorOccurred: "An error occurred. Please try again later.",
+    tryAgain: "Try Again",
+    unauthorized: "Unauthorized",
+    unauthorizedDesc: "You don't have permission to access this page.",
+    backToLogin: "Back to Login",
+    errorLoading: "Error Loading Data",
+  },
+  ru: {
+    // Auth
+    login: "Вход",
+    logout: "Выход",
+    email: "Эл. почта",
+    password: "Пароль",
+    enterCredentials: "Введите ваши данные для входа",
+    loginSuccess: "Вход выполнен",
+    welcomeBack: "С возвращением, {name}!",
+    loginFailed: "Ошибка входа",
+    invalidCredentials: "Неверные данные. Пожалуйста, попробуйте снова.",
+    demoHint: "Подсказка: Используйте любой email из файла users.json",
+
+    // Dashboard
+    dashboard: "Панель управления",
+    welcomeMessage: "Добро пожаловать, {name}! Вот ваши проекты.",
+    searchProjects: "Поиск проектов...",
+    all: "Все",
+    active: "Активные",
+    ongoing: "В процессе",
+    planned: "Запланированные",
+    completed: "Завершенные",
+    clickToViewDetails: "Нажмите для просмотра деталей",
+    noProjectsFound: "Проекты не найдены",
+
+    // Project Details
+    status: "Статус",
+    addTask: "Добавить задачу",
+    addNewTask: "Добавить новую задачу",
+    enterTaskDetails: "Введите детали новой задачи",
+    taskTitle: "Название задачи",
+    selectStatus: "Выберите статус",
+    projectNotFound: "Проект не найден",
+    noTasksInStatus: "Нет задач в этом статусе",
+    tasks: "Задачи",
+
+    // Team
+    teamMembers: "Участники команды",
+    addMember: "Добавить участника",
+    addTeamMember: "Добавить участника команды",
+    addTeamMemberDesc: "Добавить участника команды в этот проект",
+    user: "Пользователь",
+    selectUser: "Выберите пользователя",
+    role: "Роль",
+    enterRole: "Введите роль (например, Разработчик)",
+    noTeamMembers: "Нет участников, назначенных на этот проект",
+    remove: "Удалить",
+
+    // Stats
+    totalProjects: "Всего проектов",
+    activeProjects: "Активные проекты",
+    completedProjects: "Завершенные проекты",
+    taskCompletion: "Выполнение задач",
+
+    // Settings
+    settings: "Настройки",
+    profile: "Профиль",
+    yourProfileInfo: "Информация о вашем п��офиле",
+    appearance: "Внешний вид",
+    manageAppearance: "Управление темой и языком",
+    theme: "Тема",
+    light: "Светлая",
+    dark: "Темная",
+    system: "Системная",
+    language: "Язык",
+
+    // Errors
+    pageNotFound: "Страница не найдена",
+    pageNotFoundDesc: "Страница, которую вы ищете, не существует или была перемещена.",
+    backToHome: "Вернуться на главную",
+    somethingWentWrong: "Что-то пошло не так",
+    errorOccurred: "Произошла ошибка. Пожалуйста, попробуйте позже.",
+    tryAgain: "Попробовать снова",
+    unauthorized: "Нет доступа",
+    unauthorizedDesc: "У вас нет разрешения на доступ к этой странице.",
+    backToLogin: "Вернуться к входу",
+    errorLoading: "Ошибка загрузки данных",
+  },
+}
